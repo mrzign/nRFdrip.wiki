@@ -1,1 +1,0 @@
-## Configure the xDrip+ app
