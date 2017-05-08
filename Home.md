@@ -32,3 +32,5 @@ The nRFdrip does not contain any firmware from the beginning. In order to flash 
 - **Step 6:** If it was successfully flashed, the RED LED will lit up solid and the BLUE LED will start flashing. Now move the power switch to **OFF** position and disconnect your JLINK debugger from your PC.
 - **Step 7:** Disconnect your JLINK debugger from the nRFdrip. Put your finger on the battery and hold back the PCB while gently lifting the debugger connector from the pin header.
 - **Step 8:** Congratulations. Your nRFdrip is flashed with the latest firmware. Now it is time to configure the uploader phone.
+
+[Configure the phone app](https://github.com/mrzign/nRFdrip/wiki/Configure-the-phone-app)
