@@ -1,1 +1,0 @@
-## Flash the nRFdrip with firmware
