@@ -33,3 +33,5 @@ When the battery level is critically low, the nRFdrip will flash the red indicat
 This indication is repeated each 5 minutes until the user have charged the battery to a level of which it can operate.
 
 If the nRFdrip have been powered off and is powered on with the switch when the battery level is critical, it will flash the red indicator 3 times quickly and shut itself down. This indication is repeated each 5 minutes until the user have charged the battery to a level of which it can operate.
+
+Go back to [main](https://github.com/mrzign/nRFdrip/wiki)
