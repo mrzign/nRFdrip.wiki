@@ -18,6 +18,7 @@ Once the xDrip-plus is installed you are ready to configure it.
 - **Step 5:** Select `Less common settings` further down in the settings menu and 
    - Check `Run Collector in foreground` (recommended)
    - Check `Display Bridge Battery` (it will make the nRFdrip battery level visible in the graph chart view)
+   - Enter `Bluetooth Settings` and uncheck `Bluetooth Watchdog`
 - **Step 5:** Go back to main menu and select `Start Sensor` and complete the questions.
 - **Step 6:** After two values are received (10 minutes) it should require two BG values for calibration
 - **Step 7:** Enter the main menu and choose `Enter double calibration` and enter the two BG values
