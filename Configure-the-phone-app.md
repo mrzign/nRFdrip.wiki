@@ -24,3 +24,5 @@ Once the xDrip-plus is installed you are ready to configure it.
 - **Step 8:** Congratulations, you've done it!
 
 For further details of the nRFdrip indications, states and the xDrip-plus UI, see the [nRFdrip manual](https://github.com/mrzign/nRFdrip/wiki/nRFdrip-Manual)
+
+Go back to [main](https://github.com/mrzign/nRFdrip/wiki)
