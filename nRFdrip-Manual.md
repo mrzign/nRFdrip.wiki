@@ -15,4 +15,19 @@
 - **Stage 11:** Once connected it will switch to solid blue indication and send the battery level together with sensor data to the phone application.
 - **Stage 12:** If no sensor data package was captured, or unsuccessfull in reconnecting to the host phone, it will indicate red. After one second it will turn off everything, including indicators, and goto sleep.
 
-Now Stage 8-12 is repetitively cycled.
+Now Stage 8-12 is repeated.
+
+### Error states (red indicator)
+- **Transmitter ID missing:** Lacking the transmitter ID is an errorous state. Transmitter ID is used to uniquely filter out the right sensor data packages and crusial for syncronizing, timing wise, with the sensor. It is received during power on of the nRFdrip. During this mode Blue is solid and Red is solid.
+
+Note! Below error states can be hard to observe since nRFdrip is only active for approximately 10 seconds in total each 5 minutes.
+- **Failed to catch sensor data:** Failing in capturing the sensor data package will be indicated as an error prior to sleep. During this mode only Red is solid, but only shortly since it goes to sleep afterwards.
+- **Failed to connect with phone:** If the host phone is unreachable, nRFdrip will eventually give up trying and indicate it as an error prior to sleep. During this mode Blue is blinking, green and red is solid, but only shortly since it goes to sleep afterwards.
+
+### nRFdrip battery status
+The nRFdrip battery level is reported each time data is transferred to the phone application. If you have enabled it to be visible in the application (see Configuring the phone app) it will appear in the upper left corner.
+
+When the battery level is critically low, the nRFdrip will flash the red indicator 3 times quickly and shut itself down. 
+This indication is repeated each 5 minutes until the user have charged the battery to a level of which it can operate normally.
+
+If the nRFdrip have been powered off and is powered on with the switch when the battery level is critical, it will flash the red indicator 3 times quickly and shut itself down. This indication is repeated each 5 minutes until the user have charged the battery to a level of which it can operate normally.
