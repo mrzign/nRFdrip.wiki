@@ -10,3 +10,9 @@ guide on the [Nightscout wiki](http://www.nightscout.info/wiki/welcome/nightscou
 3. Download the latest nightly build of the xDrip-plus app from the [xDrip-plus site](https://github.com/NightscoutFoundation/xDrip/releases) and install it on your phone. You might need to enable "_Unknown sources_" under `Settings->Security->Unknown Sources` on your Android phone to be able to install it.
 4. [Configure the phone app](https://github.com/mrzign/nRFdrip/wiki/Configure-the-phone-app)
 5. Learn how to use and interpret the nRFdrip by looking in the [nRFdrip manual](https://github.com/mrzign/nRFdrip/wiki/nRFdrip-Manual)
+
+### nRFdrip development environment
+The nRDdrip project was developed with Eclipse, the GNU compiler collection (GCC), and the GNU Debugger (GDB).
+Eclipse IDE for C/C++ Developers can be found [here](http://www.eclipse.org/downloads/packages/eclipse-ide-cc-developers/neon3).
+
+A great tutorial of how to set up the complete environment can be found [here](https://devzone.nordicsemi.com/tutorials/7/)
