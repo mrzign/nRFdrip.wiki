@@ -34,4 +34,7 @@ This indication is repeated each 5 minutes until the user have charged the batte
 
 If the nRFdrip have been powered off and is powered on with the switch when the battery level is critical, it will flash the red indicator 3 times quickly and shut itself down. This indication is repeated each 5 minutes until the user have charged the battery to a level of which it can operate.
 
+### Changing sensor transmitter
+When the sensor transmitter needs to be replaced, the new Transmitter ID needs to be entered in the xDrip-plus application. It is recommended to power toggle the nRFdrip when that is done. This is to ensure that the new Transmitter ID is transfered to the nRFdrip and that it syncronizes successfully to it.
+
 Go back to [main](https://github.com/mrzign/nRFdrip/wiki)
